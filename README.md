@@ -4,7 +4,7 @@ AI application server. It runs an invoke pipeline for agents: session and run tr
 
 This repository holds the library workspace (`crates/`) and one example server, `examples/showcase`.
 
-Check out `riverbase` and `river-reed` as siblings of this directory. The workspace manifest depends on them at `../riverbase/crates/…` and `../river-reed`. Cargo needs `river-reed` present even in a build without the security rules.
+Check out `riverbase` as a sibling of this directory. The workspace manifest depends on its crates at `../riverbase/crates/…`.
 
 ## Pipeline
 
